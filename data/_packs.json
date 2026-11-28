@@ -1,12 +1,22 @@
 [
     {
         "name": "Sonic Wave Pack",
-        "points": 50,
+        "points": 235,
         "levels": [
             "swr",
             "sonic wave",
             "auditory_breaker"
         ],
         "colour": "#0088FF"
+    },
+    {
+        "name": "Apocalyptic Trilogy",
+        "points": 198.463,
+        "levels": [
+            "bloodbath",
+            "aftermath",
+            "cataclysm"
+        ],
+        "colour": "#8B0000"
     }
 ]
