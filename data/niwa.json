@@ -14,11 +14,16 @@
         "Asuith",
         "Genoxide"
     ],
-    "verifier": "MEMOGDS",
-    "verification": "https://www.youtube.com/watch?v=_Vw7z1bXwYw",
+    "verifier": "ryzai",
+    "verification": "https://www.youtube.com/watch?v=ID_DEL_VIDEO",
     "percentToQualify": 56,
     "password": "Free Copy",
     "records": [
+        {
+            "user": "MEMOGDS",
+            "link": "https://www.youtube.com/watch?v=_Vw7z1bXwYw",
+            "percent": 100
+        },
         {
             "user": "Kyuux7",
             "link": "https://www.youtube.com/watch?v=NxI-ER8m7k8",
@@ -27,6 +32,11 @@
         {
             "user": "GaxZGD",
             "link": "https://www.youtube.com/watch?v=PejNNepuWSc",
+            "percent": 100
+        },
+        {
+            "user": "RedFrame",
+            "link": "https://www.youtube.com/watch?v=7yLu8kOYxvg",
             "percent": 100
         }
     ]
