@@ -3,11 +3,16 @@
     "name": "Acu",
     "author": "Neigefeu",
     "creators": ["Neigefeu"],
-    "verifier": "MEMOGDS",
-    "verification": "https://www.youtube.com/watch?v=3SrkslejFcc",
+    "verifier": "ryzai",
+    "verification": "https://www.youtube.com/watch?v=yeUAVqBbUys",
     "percentToQualify": 56,
     "password": "Free Copy",
     "records": [
+        {
+            "user": "MEMOGDS",
+            "link": "https://www.youtube.com/watch?v=3SrkslejFcc",
+            "percent": 100
+        },
         {
             "user": "Kyuux7",
             "link": "https://www.youtube.com/watch?v=hD_kKiQDoR0",
