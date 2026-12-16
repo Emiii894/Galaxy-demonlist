@@ -1,11 +1,17 @@
 {
     "id": 62214792,
-    "name": "Azurite",
+    "name": "Azurite (Sillow)",
     "author": "Sillow",
     "creators": ["Sillow"],
-    "verifier": "Kyuux7",
-    "verification": "https://www.youtube.com/watch?v=-jscJ9rDSww",
+    "verifier": "ryzai",
+    "verification": "https://www.youtube.com/watch?v=F0iDZ_ZGhdc",
     "percentToQualify": 56,
     "password": "Free Copy",
-    "records": []
+    "records": [
+        {
+            "user": "Kyuux7",
+            "link": "https://www.youtube.com/watch?v=-jscJ9rDSww",
+            "percent": 100
+        }
+    ]
 }
